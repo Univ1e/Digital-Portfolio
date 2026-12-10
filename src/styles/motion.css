@@ -1,0 +1,94 @@
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes portrait-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0) scale(0.972);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes name-in {
+  from {
+    transform: translate3d(0, 112%, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* One entrance, once per visit. */
+.topbar {
+  animation: fade-in 900ms var(--ease-enter) 60ms both;
+}
+
+.hero__portrait {
+  animation: portrait-in 1200ms var(--ease-enter) 180ms both;
+}
+
+.eyebrow {
+  animation: fade-up 800ms var(--ease-enter) 240ms both;
+}
+
+.name__line:nth-child(1) .name__word {
+  animation: name-in 1050ms var(--ease-enter) 300ms both;
+}
+
+.name__line:nth-child(2) .name__word {
+  animation: name-in 1050ms var(--ease-enter) 400ms both;
+}
+
+.lead {
+  animation: fade-up 820ms var(--ease-enter) 540ms both;
+}
+
+.panel {
+  animation: fade-up 880ms var(--ease-enter) 620ms both;
+}
+
+.direct {
+  animation: fade-up 880ms var(--ease-enter) 710ms both;
+}
+
+.footer {
+  animation: fade-in 900ms var(--ease-enter) 820ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .scene__media img {
+    opacity: 1;
+    transform: none;
+  }
+
+  .scene__fog {
+    animation: none;
+  }
+}

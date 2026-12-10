@@ -1,0 +1,32 @@
+{
+  "name": "artem-kuzmin",
+  "version": "1.0.0",
+  "description": "Personal digital identity for Artem Kuzmin",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "images": "node scripts/prepare-images.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "share": "node scripts/share.mjs",
+    "check": "node scripts/check.mjs",
+    "viewports": "node scripts/viewports.mjs"
+  },
+  "keywords": [],
+  "author": "Artem Kuzmin",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

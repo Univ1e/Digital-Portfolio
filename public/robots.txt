@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://univ1e.github.io/artem-kuzmin/sitemap.xml

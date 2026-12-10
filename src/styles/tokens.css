@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Archivo';
+  src: url('../assets/fonts/archivo-latin-wdth.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('../assets/fonts/geist-mono-latin-wght.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colour — obsidian, graphite, silver */
+  --bg: #050607;
+  --bg-soft: #0a0b0d;
+  --ink: #f3f5f7;
+  --ink-soft: #c7cbd1;
+  --muted: #a4a9b0;
+  --dim: #858a91;
+  --line: rgba(255, 255, 255, 0.13);
+  --line-soft: rgba(255, 255, 255, 0.065);
+  --glass: rgba(255, 255, 255, 0.055);
+  --glass-strong: rgba(255, 255, 255, 0.09);
+  --focus: #eef3f8;
+
+  /* Type */
+  --sans: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mono: 'Geist Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Space and shape */
+  --page-max: 1200px;
+  --page-x: clamp(18px, 4.2vw, 64px);
+  --r-panel: 24px;
+  --r-tile: 16px;
+  --r-small: 8px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-in: 150ms;
+  --t-out: 120ms;
+  --t-press: 90ms;
+}
