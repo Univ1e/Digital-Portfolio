@@ -3,7 +3,7 @@
 A single-page personal site built as a quiet, obsidian-black business card: one portrait, one name,
 five channels, three ways to get in touch. Mobile first, static, and deployed on GitHub Pages.
 
-**Live:** https://univ1e.github.io/artem-kuzmin/
+**Live:** https://univ1e.github.io/Digital-Portfolio/
 
 ![Artem Kuzmin — digital identity](public/share.jpg)
 
