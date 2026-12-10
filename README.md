@@ -1,7 +1,7 @@
 # Artem Kuzmin — digital identity
 
 A single-page personal site built as a quiet, obsidian-black business card: one portrait, one name,
-four channels, three ways to get in touch. Mobile first, static, and deployed on GitHub Pages.
+five channels, three ways to get in touch. Mobile first, static, and deployed on GitHub Pages.
 
 **Live:** https://univ1e.github.io/artem-kuzmin/
 
@@ -34,7 +34,7 @@ Requires Node 20+ (Node 22 is used in CI).
 | --- | --- |
 | Name, page title, description | `index.html` (`<title>`, `<meta name="description">`, the `<h1>`) |
 | Tagline | `index.html` (`.lead`) and the same line in the meta description |
-| Social links (Telegram, Instagram, TikTok, PlayStation) | `index.html` — the four `.channel` anchors |
+| Social and project links (Telegram, Instagram, TikTok, PlayStation, SideTrackIt) | `index.html` — the five `.channel` anchors |
 | Phone, SMS, email | `index.html` — the three `.action` anchors in the **Direct** block |
 | Contact card | `public/artem-kuzmin.vcf` |
 | Profile photo | `assets-source/portrait.jpg` → run `npm run images` |

@@ -9,5 +9,6 @@ X-SOCIALPROFILE;TYPE=telegram:https://t.me/univ1e
 X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/univ1e
 X-SOCIALPROFILE;TYPE=tiktok:https://www.tiktok.com/@univ1e
 X-SOCIALPROFILE;TYPE=playstation:https://profile.playstation.com/UniVie_PL
-NOTE:Here you can find my socials and get in touch with me.
+X-SOCIALPROFILE;TYPE=project:https://sidetrackit-demo.vercel.app/
+NOTE:Here you can find my socials, my project SideTrackIt, and get in touch with me.
 END:VCARD
