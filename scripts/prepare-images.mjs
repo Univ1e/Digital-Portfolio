@@ -37,10 +37,18 @@ const mobile = sharp(SRC_BG)
 await mobile.clone().avif({ quality: 52, effort: 6 }).toFile(`${OUT}/background-mobile.avif`)
 await mobile.clone().webp({ quality: 78, effort: 6 }).toFile(`${OUT}/background-mobile.webp`)
 
-// --- Portrait: 3:4 crop, face and hand, monochrome -------------------------
-const cropWidth = Math.round(portraitMeta.height * 0.75) // 1332
+// --- Portrait: full-body 3:4 crop, monochrome ------------------------------
+// Crop from the bottom so the whole subject stays visible, and centre the
+// frame on the person rather than on the source image.
+const cropHeight = Math.round(portraitMeta.height * 0.615)
+const cropWidth = Math.round(cropHeight * 0.75)
 const portrait = sharp(SRC_PORTRAIT)
-  .extract({ left: 80, top: 0, width: cropWidth, height: portraitMeta.height })
+  .extract({
+    left: Math.round(portraitMeta.width * 0.143),
+    top: portraitMeta.height - cropHeight,
+    width: cropWidth,
+    height: cropHeight,
+  })
   .modulate({ saturation: 0 })
   .linear(1.04, -4)
 
